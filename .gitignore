@@ -1,0 +1,21 @@
+node_modules
+dist
+.vercel
+
+# Env files (contain secrets used by Vite at build time)
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage
+
